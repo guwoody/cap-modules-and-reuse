@@ -1,0 +1,23 @@
+{
+  "name": "cap-modules-and-reuse",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@guwoody/common": "^1.0.0",
+    "@sap/cds": "^9.6.4",
+    "express": "^4.22.1"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2.1.2"
+  },
+  "workspaces": [
+    "packages/@guwoody/common"
+  ]
+}
